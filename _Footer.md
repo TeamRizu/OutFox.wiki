@@ -1,1 +1,1 @@
-_Documentation released the CC-BY-SA 4.0 license attributed via hyperlink to page unless otherwise noted._
+_Documentation released the [CC-BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/) license attributed via hyperlink to page, unless otherwise noted._

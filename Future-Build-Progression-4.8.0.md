@@ -8,11 +8,17 @@
 * ❕✅🐲 Custom Font loading support
 * ❕✅🐲 New font rendering
 * ❕✅🐲 Fix texture buffer inconsistencies in RageTextureManager
+* ❕✅🐲 Fixed internal Threads overflow
+* ❕✅🐲 Fixed resolution of some broken actorframe calls
+* ❕✅ Removed libMAD and it's dependencies
+* ❕✅ Fixed several pointer dereferences in actor handling
+* ❕✅ Added new dr_mp3 MP3 Driver (clean for closed source phase)
+* ❕✅ Added new libmpeg123 MP3 Driver (not in repo but available for open source phase)
+* ❕✅ Fixed a few missing casts in the GL pipe
 * ❕✅ Fixed missing oem102 key for foreign keyboards
 * ❕✅ Fixed bad issues with variables in RageSurface
 * ❕✅ Revert C++ opts until the new compile method is finished
 * ❕✅ Fixed absf math issues when calculating locations
-* ❕✅ 2 New Mp3 Drivers to remove licencing issues (One used while we're in closed alpha)
 * ❕✅ Fix compiler unoptimised functions causing slowdown on tweens
 * ❕✅ Prevent centering when > 1p occurs
 * ❕✅ Fix sizing on > 6/8 panel modes
@@ -22,7 +28,7 @@
 * ❕✅ Change round method on stats display
 * ❕✅ Initial hold judgement customisation support
 * ❕✅ Fix some analogue inputs being seen as 'depressed' when they were not (Thanks JapanYoshi)
-* ❕✅ Fix Left Analogue sticks not being detected on some controllers (Thanks JapanYoshi)
+* ❕✅ Fix left analogue sticks not being detected on some controllers (Thanks JapanYoshi)
 * ❕✅🐲 Changed the use of ragefile within sound engine
 * ❕✅🐲 Removed GL 4.6 and 3.3 due to windows 10 update bugs killing the intel driver
 * ❕✅📝 Fixed Esc not leaving test input screen [Issue #41](https://github.com/TeamRizu/OutFox/issues/41) (Thanks Moru!)
@@ -36,6 +42,7 @@
 **Windows:**
 * ❕✅ Fixed dll issues with older videos
 * ❕✅ Fixed edge case overflow on ttf loading
+* ❕✅ Fixed missing return path
 * ❕✅🐲 Removed Loading Window win32 and its baggage
 * ❕✅🐲 Removed deprecated WINAPI callbacks
 
@@ -64,4 +71,4 @@
 * ✅ Translations updated from Hanubeki (Japanese)
 * ✅ Translations updated from Jose_Varela (Spanish)
 
-(24/07/20)
+(07/Aug/20)

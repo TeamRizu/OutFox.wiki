@@ -26,7 +26,7 @@
 * ❕✅ Fix size of notefild via AR over ScreenWidth
 * ❕✅ Allow HoldJudgements to receive Player variables
 * ❕✅ Change round method on stats display
-* ❕✅ Initial hold judgement customisation support
+* ❕✅ Support for toggling audio preview modes for ScreenSelectMusic
 * ❕✅ Fix some analogue inputs being seen as 'depressed' when they were not (Thanks JapanYoshi)
 * ❕✅ Fix left analogue sticks not being detected on some controllers (Thanks JapanYoshi)
 * ❕✅🐲 Changed the use of ragefile within sound engine

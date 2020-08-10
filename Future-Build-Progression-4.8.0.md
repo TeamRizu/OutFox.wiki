@@ -66,7 +66,7 @@
 * ❕✅ Adjust Sound buffer sizes to ease CPU load
 
 **Community Content:**
-* ✅ Translations updated from Moru, SHRIMP0 and SheepyChris  (Brazilian Portuguese)
+* ✅ Translations updated from Moru, SHRMP0 and SheepyChris  (Brazilian Portuguese)
 * ✅ Translations updated from MoNeko (Polish) 
 * ✅ Translations updated from Hanubeki (Japanese)
 * ✅ Translations updated from Jose_Varela (Spanish)

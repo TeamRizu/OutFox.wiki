@@ -22,7 +22,7 @@
 * ❕✅ Fix compiler unoptimised functions causing slowdown on tweens
 * ❕✅ Prevent centering when > 1p occurs
 * ❕✅ Fix sizing on > 6/8 panel modes
-* ❕✅ Make ScreenTextEntry handle caps lock once more
+* ❕✅📝 Make ScreenTextEntry handle caps lock once more [Issue #13](https://github.com/TeamRizu/OutFox/issues/13)(Thanks Moru!)
 * ❕✅ Fix size of notefild via AR over ScreenWidth
 * ❕✅ Allow HoldJudgements to receive Player variables
 * ❕✅ Change round method on stats display

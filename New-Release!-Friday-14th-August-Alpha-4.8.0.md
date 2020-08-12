@@ -2,21 +2,22 @@
 ## Next Major Update (5.0.0 Anniversary Edition) December 2020
 
 ## MAJOR INPUT UPDATE!
-> ❕✅🐲 New Selectable Input system
-> ❕✅🐲 Added new legacy Input to fix regressions in Windows and Ubuntu
-> ❕✅🐲 Fixed bug with Modern XInput method causing slowdowns
-> ❕✅🐲 Fixed bug with ParaPara Controller not being detected
-> ❕✅🐲 Fixed bug with Bemani Controllers not being detected
-> ❕✅🐲 Fixed bug with Hori PS2 Controllers not being detected
-> ❕✅🐲 Fixed bug with PS2 Adapted Controllers not being detected
-> ❕✅🐲 Added new Init() functions for controllers
-> ❕✅🐲 Added new ReAssign functions for controllers
-> ❕✅🐲 Fixed error in update loop that added controllers twice to the system
-> ❕✅🐲 Fixed edge case crashes when adding names to controllers plugged in
-> ❕✅🐲 Fixed error in option row not setting the preference value.
-> ❕✅🐲 Added new ``UseOldJoystickMapping`` preference to choose your input system
-> ❕✅🐲 Fixed some older controllers causing a stuck button
-> ❕✅🐲 Fixed some older controllers (Pre-2009) from polling at 250ms
+
+* > ❕✅🐲 New Selectable Input system
+* > ❕✅🐲 Added new legacy Input to fix regressions in Windows and Ubuntu
+* > ❕✅🐲 Fixed bug with Modern XInput method causing slowdowns
+* > ❕✅🐲 Fixed bug with ParaPara Controller not being detected
+* > ❕✅🐲 Fixed bug with Bemani Controllers not being detected
+* > ❕✅🐲 Fixed bug with Hori PS2 Controllers not being detected
+* > ❕✅🐲 Fixed bug with PS2 Adapted Controllers not being detected
+* > ❕✅🐲 Added new Init() functions for controllers
+* > ❕✅🐲 Added new ReAssign functions for controllers
+* > ❕✅🐲 Fixed error in update loop that added controllers twice to the system
+* > ❕✅🐲 Fixed edge case crashes when adding names to controllers plugged in
+* > ❕✅🐲 Fixed error in option row not setting the preference value.
+* > ❕✅🐲 Added new ``UseOldJoystickMapping`` preference to choose your input system
+* > ❕✅🐲 Fixed some older controllers causing a stuck button
+* > ❕✅🐲 Fixed some older controllers (Pre-2009) from polling at 250ms
 
 This edition features another rewrite of the Input System for OutFox. Due to windows updates, (and Ubuntu updates) that have directly affected several of our users, we have taken the time to bring forward our plans to fix this sooner rather that later.
 
@@ -29,32 +30,32 @@ The legacy mode returns to a slightly more familiar system from 5.1/5.0 so those
 On the subject of ParaPara Paradise, this month has seen a lot of work and collaboration to finally fix some of the glaring issues for this mode. We will continue to do this for all our modes, so look out for updates!
 
 ## ParaPara Paradise mode has been given a swathe of fixes:
-> ❕✅ Fixed Noteskin loading on PPP mode
-> ❕✅ Fixed missing theme elements on PPP mode
-> ❕✅ Added new timing windows for PPP mode, which match the PS2/2nd Mix games
-> ❕✅ Added new judgement names for PPP mode to match PS2/2nd Mix
-> ❕✅ Added new Tick hit support - This allows for a hit if the sensor is triggered, as per the original games
-> ❕✅ Added new Hold Tick Hit support - Fixes a long overdue bug in holds on PPP mode.
-> ❕✅ Added new column style 'active' when a sensor is triggered, to closer match the original games
-> ❕✅ Added 2 player support for PPP mode
-> ❕✅ Fixed PPP controller buttons not being recognised in game
-> ❕✅ Added new default noteskin for PPP mode
-> ❕✅ Added new Jara noteskin for PPP mode
-> ❕✅ Fixed evaluation screen elements causing an edge case crash
-> ❕✅ Fixed how the game records play details to be more accurate to the original play experience.
-> ❕✅ Fixed Rate mode being set to a weird value
-> ❕✅ Fixed Speed Mod. For accurate arcade experience, use A or C mod, between 100-300, we feel the sweet spot is 125-175
-> ❕✅ Fixed missing gameplay elements
+* > ❕✅ Fixed Noteskin loading on PPP mode
+* > ❕✅ Fixed missing theme elements on PPP mode
+* > ❕✅ Added new timing windows for PPP mode, which match the PS2/2nd Mix games
+* > ❕✅ Added new judgement names for PPP mode to match PS2/2nd Mix
+* > ❕✅ Added new Tick hit support - This allows for a hit if the sensor is triggered, as per the original games
+* > ❕✅ Added new Hold Tick Hit support - Fixes a long overdue bug in holds on PPP mode.
+* > ❕✅ Added new column style 'active' when a sensor is triggered, to closer match the original games
+* > ❕✅ Added 2 player support for PPP mode
+* > ❕✅ Fixed PPP controller buttons not being recognised in game
+* > ❕✅ Added new default noteskin for PPP mode
+* > ❕✅ Added new Jara noteskin for PPP mode
+* > ❕✅ Fixed evaluation screen elements causing an edge case crash
+* > ❕✅ Fixed how the game records play details to be more accurate to the original play experience.
+* > ❕✅ Fixed Rate mode being set to a weird value
+* > ❕✅ Fixed Speed Mod. For accurate arcade experience, use A or C mod, between 100-300, we feel the sweet spot is 125-175
+* > ❕✅ Fixed missing gameplay elements
 
 We hope you all enjoy the new revamped Para Mode, and remember it's also playable on MacOS fully for the first time! If you have any feedback or questions please do not hesitate to contact us on the discord!
 
 ## New Loading Window
-> ❕✅🐲 New loading song error checking - The log will tell you about bad songs
-> ❕✅🐲 New loading window system
-> ❕✅🐲 Support UTF-8 on new loading window
-> ❕✅🐲 New themeable loading window
-> ❕✅🐲 Custom Font loading support
-> ❕✅🐲 New font rendering
+* > ❕✅🐲 New loading song error checking - The log will tell you about bad songs
+* > ❕✅🐲 New loading window system
+* > ❕✅🐲 Support UTF-8 on new loading window
+* > ❕✅🐲 New themeable loading window
+* > ❕✅🐲 Custom Font loading support
+* > ❕✅🐲 New font rendering
 
 This version sees the launch of a new loading window, which has plagued the game since 2007. We plan to use this new window for more features in the future, and it will become fully themeable for those of you that wish to modify it. It is cross platform so replaces the legacy Linux Loader, and the horribly bugged MacOSX loader. The other good thing about this mode is when you load songs, it will check your audio files for availability. What this means, if the file is corrupted or damaged, or just unable to be loaded by the game, you will get a notice in your log file. For ease of viewing, you can scan the games songs with the new version, then check out ``info.txt`` in your ``/logs`` folder. if you have any damaged songs or corrupt mp3s etc, they will be logged here. An example from my own simfile collection:
 
@@ -65,12 +66,12 @@ We hope you find this a welcome addition, as it will prevent some sudden crashin
 We have plans to allow the online patcher and for configurations to be changed/set up for the future, so I'm hoping it is stable for you all and works as designed.
 
 ## New MP3 Driver:
-> ❕✅ Removed libMAD and it's dependencies
-> ❕✅ Added new dr_mp3 MP3 Driver (clean for closed source phase)
-> ❕✅ Added new libmpeg123 MP3 Driver (not in repo but available for open source phase)
-> ❕✅🐲 Fixed internal Threads overflow
-> ❕✅🐲 Fixed internal buffer sizes
-> ❕✅🐲 Set modern system settings to allow transition
+* > ❕✅ Removed libMAD and it's dependencies
+* > ❕✅ Added new dr_mp3 MP3 Driver (clean for closed source phase)
+* > ❕✅ Added new libmpeg123 MP3 Driver (not in repo but available for open source phase)
+* > ❕✅🐲 Fixed internal Threads overflow
+* > ❕✅🐲 Fixed internal buffer sizes
+* > ❕✅🐲 Set modern system settings to allow transition
 
 This has been in the background for some time. LibMAD has been a bit of a thorn in our side for some years, and as it is also GPL, it does not really fit with our closed source phase, so we have spent the past 3 months working on a resolution. We have two drivers, Libmpeg123, and dr_mp3. Libmpeg123 will be added when we open source, and currently is on a closed branch not for distribution. dr_mp3 is the new library we have chosen to fully support as it finally adds VBR support, it's lightweight, and also finally stops one of the ``broken_pipe`` problems on the Raspberry Pi 2/3 boards. It also has meant we have taken the time to identify more problems with the sound delivery in the game, so we will be fixing these in the future. For now we have tweaked the pipe to be consistent across drivers, so this also has given us a better experience across the different modes. We also will be looking at a new asynchronous loading mode for Keysounds, primarily for beat/popn so the load times will be reduced and this will deliver a better player experience.
 
@@ -79,62 +80,62 @@ If you experience any issues with the new sound driver, do let us know, but it h
 The other fixes for this month include:
 
 **ALL:**
-> ❕✅🐲 Fix texture buffer inconsistencies in RageTextureManager
-> ❕✅🐲 Fixed resolution of some broken actorframe calls
-> ❕✅ Fixed several pointer dereferences in actor handling
-> ❕✅ Fixed a few missing casts in the GL pipe
-> ❕✅ Fixed missing oem102 key for foreign keyboards
-> ❕✅ Fixed bad issues with variables in RageSurface
-> ❕✅ Revert C++ opts until the new compile method is finished
-> ❕✅ Fixed absf math issues when calculating locations
-> ❕✅ Fix compiler unoptimised functions causing slowdown on tweens
-> ❕✅ Prevent centering when > 1p occurs
-> ❕✅ Fix sizing on > 6/8 panel modes
-> ❕✅ Fix size of notefild via AR over ScreenWidth
-> ❕✅ Allow HoldJudgements to receive Player variables
-> ❕✅ Change round method on stats display
-> ❕✅ Support for toggling audio preview modes for ScreenSelectMusic
-> ❕✅ Fix some analogue inputs being seen as 'depressed' when they were not (Thanks JapanYoshi)
-> ❕✅ Fix left analogue sticks not being detected on some controllers (Thanks JapanYoshi)
-> ❕✅🐲 Changed the use of ragefile within sound engine
-> ❕✅🐲 Removed GL 4.6 and 3.3 due to windows 10 update bugs killing the intel driver
-> ❕✅📝 Fixed Esc not leaving test input screen [Issue #41](https://github.com/TeamRizu/OutFox/issues/41) (Thanks Moru!)
-> ❕✅📝 Allowed early dismissal of input keybind warning [Issue 40](https://github.com/TeamRizu/OutFox/issues/40) 
-> ❕✅📝 Fixed non-random Seed generation for game/stage [Issue 38](https://github.com/TeamRizu/OutFox/issues/38) (Thanks JustinLove)
-> ❕✅📝 Fixed Game Crash in Extended/Course Mode [Issue 29](https://github.com/TeamRizu/OutFox/issues/29) (Thanks Jubo)
-> ❕✅📝 Fixed FPS Slowdown on some GPUs [Issue 25](https://github.com/TeamRizu/OutFox/issues/25) (Thanks LightningSkunk)
-> ❕✅📝 Fixed Notefield Overlaps on Center 1 player [Issue 24](https://github.com/TeamRizu/OutFox/issues/24) (Thanks SilentTempest83/Neko²)
-> ❕✅📝 Fixed Random noteskins failing to activate [Issue 21](https://github.com/TeamRizu/OutFox/issues/21) (Thanks bibusdax)
-> ❕✅📝 Make ScreenTextEntry handle caps lock once more [Issue #13](https://github.com/TeamRizu/OutFox/issues/13)(Thanks Moru!)
-**Windows:**
+* > ❕✅🐲 Fix texture buffer inconsistencies in RageTextureManager
+* > ❕✅🐲 Fixed resolution of some broken actorframe calls
+* > ❕✅ Fixed several pointer dereferences in actor handling
+* > ❕✅ Fixed a few missing casts in the GL pipe
+* > ❕✅ Fixed missing oem102 key for foreign keyboards
+* > ❕✅ Fixed bad issues with variables in RageSurface
+* > ❕✅ Revert C++ opts until the new compile method is finished
+* > ❕✅ Fixed absf math issues when calculating locations
+* > ❕✅ Fix compiler unoptimised functions causing slowdown on tweens
+* > ❕✅ Prevent centering when > 1p occurs
+* > ❕✅ Fix sizing on > 6/8 panel modes
+* > ❕✅ Fix size of notefild via AR over ScreenWidth
+* > ❕✅ Allow HoldJudgements to receive Player variables
+* > ❕✅ Change round method on stats display
+* > ❕✅ Support for toggling audio preview modes for ScreenSelectMusic
+* > ❕✅ Fix some analogue inputs being seen as 'depressed' when they were not (Thanks JapanYoshi)
+* > ❕✅ Fix left analogue sticks not being detected on some controllers (Thanks JapanYoshi)
+* > ❕✅🐲 Changed the use of ragefile within sound engine
+* > ❕✅🐲 Removed GL 4.6 and 3.3 due to windows 10 update bugs killing the intel driver
+* > ❕✅📝 Fixed Esc not leaving test input screen [Issue #41](https://github.com/TeamRizu/OutFox/issues/41) (Thanks Moru!)
+* > ❕✅📝 Allowed early dismissal of input keybind warning [Issue 40](https://github.com/TeamRizu/OutFox/issues/40) 
+* > ❕✅📝 Fixed non-random Seed generation for game/stage [Issue 38](https://github.com/TeamRizu/OutFox/issues/38) (Thanks JustinLove)
+* > ❕✅📝 Fixed Game Crash in Extended/Course Mode [Issue 29](https://github.com/TeamRizu/OutFox/issues/29) (Thanks Jubo)
+* > ❕✅📝 Fixed FPS Slowdown on some GPUs [Issue 25](https://github.com/TeamRizu/OutFox/issues/25) (Thanks LightningSkunk)
+* > ❕✅📝 Fixed Notefield Overlaps on Center 1 player [Issue 24](https://github.com/TeamRizu/OutFox/issues/24) (Thanks SilentTempest83/Neko²)
+* > ❕✅📝 Fixed Random noteskins failing to activate [Issue 21](https://github.com/TeamRizu/OutFox/issues/21) (Thanks bibusdax)
+* > ❕✅📝 Make ScreenTextEntry handle caps lock once more [Issue #13](https://github.com/TeamRizu/OutFox/issues/13)(Thanks Moru!)
 
-> ❕✅ Fixed dll issues with older videos
-> ❕✅ Fixed edge case overflow on ttf loading
-> ❕✅ Fixed missing return path
-> ❕✅🐲 Removed Loading Window win32 and its baggage
-> ❕✅🐲 Removed deprecated WINAPI callbacks
+**Windows:**
+* > ❕✅ Fixed dll issues with older videos
+* > ❕✅ Fixed edge case overflow on ttf loading
+* > ❕✅ Fixed missing return path
+* > ❕✅🐲 Removed Loading Window win32 and its baggage
+* > ❕✅🐲 Removed deprecated WINAPI callbacks
 
 **Linux:**
-> ❕✅ Fixed missing EGL calls in compile
-> ❕✅🐲 Re-add MacOSX 10.16 optimised code as it offers better stability
-> ❕✅🐲 Removed Loading Window linux and its baggage
-> ❕✅🐲 Removed deprecated GTK dependencies
-> ❕✅🐲 Removed deprecated X11/XRandR dependencies
-> ❕✅📝 Added upstream fix to use GLVND [SM Issue 1860](https://github.com/stepmania/stepmania/pull/1860) (Thanks mwkroening)
+* > ❕✅ Fixed missing EGL calls in compile
+* > ❕✅🐲 Re-add MacOSX 10.16 optimised code as it offers better stability
+* > ❕✅🐲 Removed Loading Window linux and its baggage
+* > ❕✅🐲 Removed deprecated GTK dependencies
+* > ❕✅🐲 Removed deprecated X11/XRandR dependencies
+* > ❕✅📝 Added upstream fix to use GLVND [SM Issue 1860](https://github.com/stepmania/stepmania/pull/1860) (Thanks mwkroening)
 
 **MacOSX:**
-> ❕✅ Fix discord linking for status updates
-> ❕✅🐲 Removed Loading Window and its baggage
-> ❕✅🐲 Removed Darwin era dependencies
-> ❕✅ Fix CMake folder inclusion
+* > ❕✅ Fix discord linking for status updates
+* > ❕✅🐲 Removed Loading Window and its baggage
+* > ❕✅🐲 Removed Darwin era dependencies
+* > ❕✅ Fix CMake folder inclusion
 
 **ARM/ARM64: (Raspberry Pi etc)**
-> ❕✅ Fix char overflow
-> ❕✅ Fix legacy 32bit FFMPEG builds
-> ❕✅ Adjust Sound buffer sizes to ease CPU load
+* > ❕✅ Fix char overflow
+* > ❕✅ Fix legacy 32bit FFMPEG builds
+* > ❕✅ Adjust Sound buffer sizes to ease CPU load
 
 **Community Content:**
-> ✅ Translations updated from Moru, SHRMP0 and SheepyChris  (Brazilian Portuguese)
-> ✅ Translations updated from MoNeko (Polish) 
-> ✅ Translations updated from Hanubeki (Japanese)
-> ✅ Translations updated from Jose_Varela (Spanish)
+* > ✅ Translations updated from Moru, SHRMP0 and SheepyChris  (Brazilian Portuguese)
+* > ✅ Translations updated from MoNeko (Polish) 
+* > ✅ Translations updated from Hanubeki (Japanese)
+* > ✅ Translations updated from Jose_Varela (Spanish)

@@ -1,3 +1,3 @@
-Welcome to the StepMania "OutFox" documentation wiki.
+Welcome to the "Project OutFox" documentation wiki front page.
 
-This wiki will contain information on how to use StepMania 5.3 and develop content for it.
+[Our New OutFox Wiki](https://OutFox.Wiki) will contain information on how to use OutFox and develop content for it.
